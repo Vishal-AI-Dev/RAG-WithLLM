@@ -1,11 +1,9 @@
 import streamlit as st
 import tempfile
 import os
-# We only import the *lightest* libraries at the top
-from langchain_community.document_loaders import PyPDFLoader, TextLoader
+-from langchain_community.document_loaders import PyPDFLoader, TextLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-# We will import the heavy libraries *inside* the functions
-
+-
 # --- UI Configuration ---
 st.set_page_config(
     page_title="DocQuery Pro 🤖",
